@@ -1,0 +1,2 @@
+* [Project proposal](https://docs.google.com/document/d/11jbmXmUynPfpPJnxv3T5xfd3CUbHbgtQs0GsjIwlZzI/edit?usp=sharing)
+* [Project worklog](https://docs.google.com/document/d/1rbotFRB_UuPUgIpflTSlS2tEKRcHkcJaP8R2rgjb_cE/edit?usp=sharing)
